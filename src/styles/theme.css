@@ -1,0 +1,250 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+    /**
+     * WE RESET ALL THE DEFAULT VALUES OF TAILWIND AND DEFINE OUR OWN VALUES
+     * IF YOU WANT ACCESS TO THE DEFAULT VALUES, YOU CAN COMMENT OUT THE --initial: *; LINE BELOW
+     */
+    --initial: *;
+
+    /**
+     * COLORS
+     */
+    /* BLACK AND WHITE */
+    --color-black: rgba(0, 0, 0, 1);
+    --color-white: rgba(255, 255, 255, 1);
+
+    /* Neutrals */
+    --color-neutral-50: rgba(247, 247, 247, 1); /* #F7F7F7 */
+    --color-neutral-100: rgba(238, 238, 238, 1); /* #EEEEEE */
+    --color-neutral-200: rgba(222, 222, 222, 1); /* #DEDEDE */
+    --color-neutral-300: rgba(185, 185, 185, 1); /* #B9B9B9 */
+    --color-neutral-400: rgba(148, 148, 148, 1); /* #949494 */
+    --color-neutral-500: rgba(118, 118, 118, 1); /* #767676 */
+    --color-neutral-600: rgba(101, 101, 101, 1); /* #656565 */
+    --color-neutral-700: rgba(92, 92, 92, 1); /* #5C5C5C */
+    --color-neutral-800: rgba(70, 70, 70, 1); /* #464646 */
+    --color-neutral-900: rgba(44, 44, 44, 1); /* #2C2C2C */
+    --color-neutral-950: rgba(26, 26, 26, 1); /* #1A1A1A */
+
+    /* Primary Blue */
+    --color-primary-blue-50: rgba(244, 246, 254, 1);
+    --color-primary-blue-100: rgba(217, 223, 251, 1);
+    --color-primary-blue-200: rgba(161, 176, 246, 1);
+    --color-primary-blue-300: rgba(105, 129, 240, 1);
+    --color-primary-blue-400: rgba(49, 82, 235, 1);
+    --color-primary-blue-500: rgba(20, 52, 203, 1);
+    --color-primary-blue-600: rgba(16, 42, 166, 1);
+    --color-primary-blue-700: rgba(13, 33, 129, 1);
+    --color-primary-blue-800: rgba(9, 23, 92, 1);
+    --color-primary-blue-900: rgba(14, 21, 57, 1);
+    --color-primary-blue-950: rgba(2, 15, 39, 1);
+
+    /* Primary Yellow */
+    --color-primary-yellow-50: rgba(255, 253, 248, 1);
+    --color-primary-yellow-100: rgba(255, 246, 222, 1);
+    --color-primary-yellow-200: rgba(254, 233, 172, 1);
+    --color-primary-yellow-300: rgba(253, 219, 122, 1);
+    --color-primary-yellow-400: rgba(253, 206, 71, 1);
+    --color-primary-yellow-500: rgba(252, 192, 21, 1);
+    --color-primary-yellow-600: rgba(214, 159, 3, 1);
+    --color-primary-yellow-700: rgba(159, 118, 2, 1);
+    --color-primary-yellow-800: rgba(103, 77, 1, 1);
+    --color-primary-yellow-900: rgba(48, 36, 1, 1);
+    --color-primary-yellow-950: rgba(20, 15, 0, 1);
+
+    /* Secondary Colors */
+    --color-secondary-red-rouge: rgba(213, 81, 104, 1);
+    --color-secondary-pink: rgba(255, 175, 212, 1);
+    --color-secondary-green: rgba(63, 154, 107, 1);
+    --color-secondary-orange: rgba(247, 160, 4, 1);
+    --color-secondary-sorbet-yellow: rgba(255, 238, 154, 1);
+    --color-secondary-light-blue: rgba(199, 237, 255, 1);
+    --color-secondary-tea-green: rgba(214, 241, 196, 1);
+    --color-secondary-brown: rgba(50, 43, 34, 1);
+
+    /* Status Colors */
+    /* Error */
+    --color-error-800: rgba(0, 111, 2, 1);
+    --color-error-500: rgba(246, 49, 49, 1);
+    --color-error-200: rgba(252, 187, 187, 1);
+
+    /* Success */
+    --color-success-800: rgba(108, 5, 5, 1);
+    --color-success-500: rgba(39, 206, 42, 1);
+    --color-success-200: rgba(195, 244, 196, 1);
+
+    /* Warning */
+    --color-warning-800: rgba(108, 61, 5, 1);
+    --color-warning-500: rgba(246, 157, 49, 1);
+    --color-warning-200: rgba(252, 223, 187, 1);
+
+    /* On Light */
+    --color-on-light-text-primary: var(--color-neutral-950);
+    --color-on-light-text-secondary: var(--color-neutral-600);
+    --color-on-light-text-inverse: var(--color-white);
+    --color-on-light-text-highlighted: var(--color-primary-blue-500);
+    --color-on-light-text-link: var(--color-primary-blue-500);
+    --color-on-light-text-link-hover: var(--color-primary-blue-900);
+    --color-on-light-text-inactive: var(--color-neutral-200);
+    --color-on-light-background-primary: var(--color-white);
+    --color-on-light-background-primary-hover: var(--color-neutral-100);
+    --color-on-light-background-primary-selected: var(--color-neutral-100);
+    --color-on-light-background-primary-inactive: var(--color-neutral-200);
+    --color-on-light-background-secondary: var(--color-neutral-100);
+    --color-on-light-background-secondary-hover: var(--color-neutral-200);
+    --color-on-light-background-secondary-selected: var(--color-neutral-200);
+    --color-on-light-background-tertiary: var(--color-neutral-50);
+    --color-on-light-background-inverse: var(--color-neutral-950);
+    --color-on-light-background-blue: var(--color-primary-blue-500);
+    --color-on-light-background-blue-hover: var(--color-primary-blue-600);
+    --color-on-light-background-blue-inactive: var(--color-primary-blue-100);
+    --color-on-light-background-dark-blue: var(--color-primary-blue-950);
+    --color-on-light-background-yello-sorbet: var(
+        --color-secondary-sorbet-yellow
+    );
+    --color-on-light-background-light-blue: var(--color-secondary-light-blue);
+    --color-on-light-background-brown: var(--color-secondary-brown);
+    --color-on-light-background-tea-green: var(--color-secondary-tea-green);
+    --color-on-light-border-primary: var(--color-neutral-950);
+    --color-on-light-border-primary-hover: var(--color-neutral-200);
+    --color-on-light-border-primary-inactive: var(--color-neutral-200);
+    --color-on-light-border-secondary: rgba(26, 26, 26, 0.15000000596046448);
+    --color-on-light-border-tertiary: var(--color-neutral-100);
+    --color-on-light-border-blue: var(--color-primary-blue-500);
+    --color-on-light-icon-primary: var(--color-neutral-950);
+    --color-on-light-icon-primary-hover: var(--color-neutral-700);
+    --color-on-light-icon-primary-inactive: var(--color-neutral-200);
+    --color-on-light-icon-inverse: var(--color-white);
+    --color-on-light-icon-brand: var(--color-primary-blue-500);
+
+    /* On Dark */
+    --color-on-dark-text-primary: var(--color-white);
+    --color-on-dark-text-secondary: var(--color-neutral-300);
+    --color-on-dark-text-inverse: var(--color-neutral-950);
+    --color-on-dark-text-highlighted: var(--color-primary-blue-200);
+    --color-on-dark-text-link: var(--color-primary-blue-200);
+    --color-on-dark-text-link-hover: var(--color-primary-blue-100);
+    --color-on-dark-text-inactive: var(--color-neutral-700);
+    --color-on-dark-background-primary: var(--color-neutral-950);
+    --color-on-dark-background-primary-hover: var(--color-neutral-900);
+    --color-on-dark-background-primary-selected: var(--color-neutral-900);
+    --color-on-dark-background-primary-inactive: var(--color-neutral-800);
+    --color-on-dark-background-secondary: var(--color-neutral-900);
+    --color-on-dark-background-secondary-hover: var(--color-neutral-800);
+    --color-on-dark-background-secondary-selected: var(--color-neutral-800);
+    --color-on-dark-background-tertiary: var(--color-neutral-800);
+    --color-on-dark-background-inverse: var(--color-white);
+    --color-on-dark-background-blue: var(--color-white);
+    --color-on-dark-background-blue-hover: var(--color-neutral-200);
+    --color-on-dark-background-blue-inactive: var(--color-neutral-600);
+    --color-on-dark-background-dark-blue: var(--color-primary-blue-950);
+    --color-on-dark-background-yello-sorbet: var(
+        --color-secondary-sorbet-yellow
+    );
+    --color-on-dark-background-light-blue: var(--color-secondary-light-blue);
+    --color-on-dark-background-brown: var(--color-secondary-brown);
+    --color-on-dark-background-tea-green: var(--color-secondary-tea-green);
+    --color-on-dark-border-primary: var(--color-white);
+    --color-on-dark-border-primary-hover: var(--color-neutral-100);
+    --color-on-dark-border-primary-inactive: var(--color-neutral-700);
+    --color-on-dark-border-secondary: rgba(255, 255, 255, 0.15000000596046448);
+    --color-on-dark-icon-primary: var(--color-white);
+    --color-on-dark-icon-primary-hover: var(--color-neutral-300);
+    --color-on-dark-icon-primary-inactive: var(--color-neutral-700);
+    --color-on-dark-icon-inverse: var(--color-neutral-950);
+    --color-on-dark-icon-brand: var(--color-primary-blue-200);
+
+    /**
+     * TYPOGRAPHY
+     */
+    --font-sans: var(--font-visa-dialect);
+    /* Font Weights */
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    /* Line Heights */
+    --leading-100: 100%;
+    --leading-105: 105%;
+    --leading-110: 110%;
+    --leading-115: 115%;
+    --leading-130: 130%;
+    --leading-140: 140%;
+    --leading-150: 150%;
+    /* Font Sizes (T-Shirt Scale) */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 1.75rem;
+    --text-3xl: 2rem;
+    --text-4xl: 2.5rem;
+    --text-5xl: 3.25rem;
+    --text-6xl: 3.75rem;
+    --text-7xl: 4rem;
+    --text-9xl: 7.5rem;
+    /* Letter Spacing (Inspired by Tailwind CSS) */
+    --tracking-wider: 0.05rem;
+    --tracking-wide: 0.01rem;
+    --tracking-normal: 0rem;
+    --tracking-snug: -0.015rem;
+    --tracking-tight: -0.0325rem;
+    --tracking-tighter: -0.05rem;
+    --tracking-extra-tight: -0.075rem;
+    --tracking-ultra-tight: -0.08rem;
+    --tracking-tightest: -0.225rem;
+
+    /**
+     * SPACING
+     */
+    --spacing: 4px;
+    --spacing-2xl: 15rem; /* 240px / 16 = 15rem */
+    --spacing-xl: 10rem; /* 160px / 16 = 10rem */
+    --spacing-lg: 5rem; /* 80px / 16 = 5rem */
+    --spacing-m: 3rem; /* 48px / 16 = 3rem */
+    --spacing-s: 2rem; /* 32px / 16 = 2rem */
+    --spacing-xs: 1.5rem; /* 24px / 16 = 1.5rem */
+    --spacing-2xs: 1rem; /* 16px / 16 = 1rem */
+    --spacing-3xs: 0.75rem; /* 12px / 16 = 0.75rem */
+    --spacing-4xs: 0.5rem; /* 8px / 16 = 0.5rem */
+    --spacing-5xs: 0.25rem; /* 4px / 16 = 0.25rem */
+    --spacing-container: 1440px;
+
+    /**
+     * BREAKPOINTS & CONTAINERS
+     */
+    --breakpoint-tablet: 1024px;
+    --breakpoint-desktop: 1440px;
+
+    /**
+     * RADIUS
+     */
+    --radius: 0.25rem; /* 4px */
+    --radius-sm: var(--radius); /* 4px */
+    --radius-md: calc(var(--radius) * 2); /* 8px */
+    --radius-lg: calc(var(--radius) * 3); /* 12px */
+    --radius-xl: calc(var(--radius) * 4); /* 16px */
+    --radius-2xl: calc(var(--radius) * 6); /* 24px */
+    --radius-full: calc(infinity * 1px);
+
+    /**
+     * SHADOWS
+     */
+
+    /**
+     * BLUR
+     */
+
+    /**
+     * PERSPECTIVE
+     */
+
+    /**
+     * ASPECT RATIOS
+     */
+
+    /**
+     * TRANSITIONS & ANIMATIONS
+     */
+}
